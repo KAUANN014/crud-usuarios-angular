@@ -9,6 +9,7 @@ Aplicação frontend Angular para estudo de operações de gerenciamento de usu�
 
 ## Executar localmente
 ```bash
+cd Crud
 npm install
 npm start
 ```
